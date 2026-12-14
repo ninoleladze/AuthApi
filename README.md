@@ -1,5 +1,7 @@
 # Auth API
 
+[![Build](https://github.com/ninoleladze/AuthApi/actions/workflows/build.yml/badge.svg)](https://github.com/ninoleladze/AuthApi/actions/workflows/build.yml)
+
 A minimal **ASP.NET Core 8** authentication API: user registration and login with BCrypt password hashing and JWT tokens, backed by EF Core and SQL Server.
 
 ## Structure
